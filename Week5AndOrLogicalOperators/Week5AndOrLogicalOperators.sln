@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Week5AndOrLogicalOperators", "Week5AndOrLogicalOperators\Week5AndOrLogicalOperators.csproj", "{BD9E6717-EE9B-4B3F-8889-FABCC7670717}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AndOperationsWtihRanges", "AndOperationsWtihRanges\AndOperationsWtihRanges.csproj", "{BEE07611-B045-40C8-93B5-7B7BD43F5076}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BD9E6717-EE9B-4B3F-8889-FABCC7670717}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BD9E6717-EE9B-4B3F-8889-FABCC7670717}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BD9E6717-EE9B-4B3F-8889-FABCC7670717}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BD9E6717-EE9B-4B3F-8889-FABCC7670717}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BEE07611-B045-40C8-93B5-7B7BD43F5076}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BEE07611-B045-40C8-93B5-7B7BD43F5076}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BEE07611-B045-40C8-93B5-7B7BD43F5076}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BEE07611-B045-40C8-93B5-7B7BD43F5076}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {59171A6A-BE97-4597-8363-817357ED60CB}
+	EndGlobalSection
+EndGlobal

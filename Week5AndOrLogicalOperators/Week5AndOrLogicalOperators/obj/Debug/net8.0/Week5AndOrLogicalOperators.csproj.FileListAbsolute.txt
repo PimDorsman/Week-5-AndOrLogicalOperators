@@ -1,0 +1,14 @@
+S:\TTK\Programming for beginners\Week5\Week5AndOrLogicalOperators\Week5AndOrLogicalOperators\bin\Debug\net8.0\Week5AndOrLogicalOperators.exe
+S:\TTK\Programming for beginners\Week5\Week5AndOrLogicalOperators\Week5AndOrLogicalOperators\bin\Debug\net8.0\Week5AndOrLogicalOperators.deps.json
+S:\TTK\Programming for beginners\Week5\Week5AndOrLogicalOperators\Week5AndOrLogicalOperators\bin\Debug\net8.0\Week5AndOrLogicalOperators.runtimeconfig.json
+S:\TTK\Programming for beginners\Week5\Week5AndOrLogicalOperators\Week5AndOrLogicalOperators\bin\Debug\net8.0\Week5AndOrLogicalOperators.dll
+S:\TTK\Programming for beginners\Week5\Week5AndOrLogicalOperators\Week5AndOrLogicalOperators\bin\Debug\net8.0\Week5AndOrLogicalOperators.pdb
+S:\TTK\Programming for beginners\Week5\Week5AndOrLogicalOperators\Week5AndOrLogicalOperators\obj\Debug\net8.0\Week5AndOrLogicalOperators.GeneratedMSBuildEditorConfig.editorconfig
+S:\TTK\Programming for beginners\Week5\Week5AndOrLogicalOperators\Week5AndOrLogicalOperators\obj\Debug\net8.0\Week5AndOrLogicalOperators.AssemblyInfoInputs.cache
+S:\TTK\Programming for beginners\Week5\Week5AndOrLogicalOperators\Week5AndOrLogicalOperators\obj\Debug\net8.0\Week5AndOrLogicalOperators.AssemblyInfo.cs
+S:\TTK\Programming for beginners\Week5\Week5AndOrLogicalOperators\Week5AndOrLogicalOperators\obj\Debug\net8.0\Week5AndOrLogicalOperators.csproj.CoreCompileInputs.cache
+S:\TTK\Programming for beginners\Week5\Week5AndOrLogicalOperators\Week5AndOrLogicalOperators\obj\Debug\net8.0\Week5AndOrLogicalOperators.dll
+S:\TTK\Programming for beginners\Week5\Week5AndOrLogicalOperators\Week5AndOrLogicalOperators\obj\Debug\net8.0\refint\Week5AndOrLogicalOperators.dll
+S:\TTK\Programming for beginners\Week5\Week5AndOrLogicalOperators\Week5AndOrLogicalOperators\obj\Debug\net8.0\Week5AndOrLogicalOperators.pdb
+S:\TTK\Programming for beginners\Week5\Week5AndOrLogicalOperators\Week5AndOrLogicalOperators\obj\Debug\net8.0\Week5AndOrLogicalOperators.genruntimeconfig.cache
+S:\TTK\Programming for beginners\Week5\Week5AndOrLogicalOperators\Week5AndOrLogicalOperators\obj\Debug\net8.0\ref\Week5AndOrLogicalOperators.dll

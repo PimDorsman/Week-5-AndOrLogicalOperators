@@ -1,0 +1,55 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "S:\\TTK\\Programming for beginners\\Week5\\Week5AndOrLogicalOperators\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BEE07611-B045-40C8-93B5-7B7BD43F5076}|AndOperationsWtihRanges\\AndOperationsWtihRanges.csproj|s:\\ttk\\programming for beginners\\week5\\week5andorlogicaloperators\\andoperationswtihranges\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEE07611-B045-40C8-93B5-7B7BD43F5076}|AndOperationsWtihRanges\\AndOperationsWtihRanges.csproj|solutionrelative:andoperationswtihranges\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD9E6717-EE9B-4B3F-8889-FABCC7670717}|Week5AndOrLogicalOperators\\Week5AndOrLogicalOperators.csproj|s:\\ttk\\programming for beginners\\week5\\week5andorlogicaloperators\\week5andorlogicaloperators\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD9E6717-EE9B-4B3F-8889-FABCC7670717}|Week5AndOrLogicalOperators\\Week5AndOrLogicalOperators.csproj|solutionrelative:week5andorlogicaloperators\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "S:\\TTK\\Programming for beginners\\Week5\\Week5AndOrLogicalOperators\\AndOperationsWtihRanges\\Program.cs",
+              "RelativeDocumentMoniker": "AndOperationsWtihRanges\\Program.cs",
+              "ToolTip": "S:\\TTK\\Programming for beginners\\Week5\\Week5AndOrLogicalOperators\\AndOperationsWtihRanges\\Program.cs",
+              "RelativeToolTip": "AndOperationsWtihRanges\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T10:37:51.5Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "S:\\TTK\\Programming for beginners\\Week5\\Week5AndOrLogicalOperators\\Week5AndOrLogicalOperators\\Program.cs",
+              "RelativeDocumentMoniker": "Week5AndOrLogicalOperators\\Program.cs",
+              "ToolTip": "S:\\TTK\\Programming for beginners\\Week5\\Week5AndOrLogicalOperators\\Week5AndOrLogicalOperators\\Program.cs",
+              "RelativeToolTip": "Week5AndOrLogicalOperators\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T12:31:21.139Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
